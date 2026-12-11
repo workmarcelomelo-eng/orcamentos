@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Orçamentos: capturar item",
+  "version": "1.0.0",
+  "description": "Envia nome, foto, preço e frete da loja para a sua página de orçamentos.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "action": { "default_popup": "popup.html", "default_title": "Adicionar ao orçamento" },
+  "background": { "service_worker": "fundo.js" },
+  "content_scripts": [
+    { "matches": ["https://*.github.io/*", "http://localhost/*", "http://127.0.0.1/*"], "js": ["ponte.js"], "run_at": "document_start" }
+  ]
+}

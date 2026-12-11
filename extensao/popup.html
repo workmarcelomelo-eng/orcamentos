@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Adicionar ao orçamento</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <p id="mensagem">Lendo a página…</p>
+  <div id="tela-app" hidden>
+    <p>Esta é a sua página de orçamentos.</p>
+    <button id="conectar" type="button" class="principal">Conectar a extensão a esta página</button>
+  </div>
+  <form id="captura" novalidate hidden>
+    <div class="cabeca">
+      <img id="foto" alt="" hidden>
+      <label>Nome<textarea id="nome" rows="3"></textarea></label>
+    </div>
+    <label>Preço por unidade, R$
+      <span class="com-botao"><input id="preco" inputmode="decimal"><button type="button" data-marcar="preco">Marcar na página</button></span>
+    </label>
+    <label>Frete, R$ (deixe vazio se não souber)
+      <span class="com-botao"><input id="frete" inputmode="decimal"><button type="button" data-marcar="frete">Marcar na página</button></span>
+    </label>
+    <div class="par">
+      <label>Loja<input id="loja"></label>
+      <label>Quantidade<input id="qtd" type="number" min="1" value="1"></label>
+    </div>
+    <label>Projeto<select id="projeto"></select></label>
+    <label>Adicionar como<select id="item"></select></label>
+    <button type="submit" class="principal">Adicionar ao orçamento</button>
+    <p id="resultado" role="status"></p>
+  </form>
+  <script src="extrair.js"></script>
+  <script src="marcar.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

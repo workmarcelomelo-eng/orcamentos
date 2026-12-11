@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: http: data:; connect-src https://api.github.com">
+  <meta name="orcamento-app" content="1">
+  <title>Meus orçamentos</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Meus orçamentos</h1>
+    <span id="estado-extensao" class="estado">Extensão não detectada</span>
+    <span id="estado-nuvem" class="estado"></span>
+    <button id="btn-backup" type="button">Backup</button>
+    <button id="btn-nuvem" type="button">Sincronizar</button>
+  </header>
+  <div class="quadro">
+    <nav id="projetos" class="projetos" aria-label="Projetos"></nav>
+    <main id="principal"></main>
+    <aside id="via" class="via" aria-label="Resumo do orçamento"></aside>
+  </div>
+  <a id="barra-total" class="barra-total" href="#via" hidden></a>
+  <dialog id="dialogo"></dialog>
+  <div id="aviso" class="aviso" role="status" hidden></div>
+  <script src="modelo.js"></script>
+  <script src="nuvem.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+:root { color-scheme: light dark; --linha: #c7cfdc; --carbono: #2545b5; --no-carbono: #fff; }
+@media (prefers-color-scheme: dark) { :root { --linha: #3a455e; --carbono: #93aaff; --no-carbono: #0d1430; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { width: 340px; margin: 0; padding: 14px; font: 14px/1.4 system-ui, sans-serif; }
+p { margin: 0 0 8px; }
+p:empty { display: none; }
+form { display: grid; gap: 9px; }
+label { display: grid; gap: 3px; min-width: 0; }
+input, select, textarea, button { font: inherit; padding: 6px 8px; border: 1px solid var(--linha); border-radius: 6px; width: 100%; }
+textarea { resize: vertical; }
+button { cursor: pointer; }
+.principal { background: var(--carbono); border-color: var(--carbono); color: var(--no-carbono); font-weight: 600; }
+.cabeca { display: flex; gap: 10px; align-items: end; }
+.cabeca img { width: 72px; height: 72px; object-fit: contain; background: #fff; border: 1px solid var(--linha); border-radius: 6px; }
+.cabeca label { flex: 1; }
+.com-botao { display: flex; gap: 6px; }
+.com-botao button { width: auto; white-space: nowrap; }
+.par { display: grid; grid-template-columns: 1fr 90px; gap: 8px; }
